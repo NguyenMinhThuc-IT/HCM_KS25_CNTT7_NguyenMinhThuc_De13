@@ -40,10 +40,10 @@ class InventoryItem:
             return self.____total_inventory_value
 
         @property
-        def total_inventory(self):
+        def total_inventory():
             return self.__total_inventory
 
-        def calculate_inventory_value(self):
+        def calculate_inventory_value():
             if self.__total_inventory_value <= 5000000:
                 self.__total_inventory = "Thấp"
             elif self.__total_inventory_value <= 20000000:

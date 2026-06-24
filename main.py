@@ -43,7 +43,7 @@ class InventoryItem:
         def total_inventory(self):
             return self.__total_inventory
 
-        def calculate_inventory_value():
+        def calculate_inventory_value(self):
             if self.__total_inventory_value <= 5000000:
                 self.__total_inventory = "Thấp"
             elif self.__total_inventory_value <= 20000000:
